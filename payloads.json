@@ -111,19 +111,19 @@
       "icon": "https://raw.githubusercontent.com/itsPLK/ps5-payload-manager/e4e72dc9d831dd09ee8fabc222ad1e7f5139050e/assets/icon0.png",
       "filename": "payload-manager.elf",
       "path": "apps/payload-manager.elf",
-      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.3/pldmgr_v0.6.3.elf",
+      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf",
       "description": "Home screen app that sends payloads to elfldr.",
-      "version": "v0.6.3",
+      "version": "v0.6.4",
       "category": "Loader",
       "author": "itsPLK",
-      "size": 2795992,
-      "checksum": "2a42054fd9725e1d9595ff4add95abc30e5b49446fcdcb96c06775a376a841c4",
-      "source_direct": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.3/pldmgr_v0.6.3.elf",
+      "size": 2828760,
+      "checksum": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528",
+      "source_direct": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf",
       "github_latest": {
         "repo": "itsPLK/ps5-payload-manager",
         "asset": "^pldmgr(_v[0-9.]+)?\\.elf$"
       },
-      "sha256": "2a42054fd9725e1d9595ff4add95abc30e5b49446fcdcb96c06775a376a841c4"
+      "sha256": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528"
     },
     {
       "name": "etaHEN-2.5B.bin",
@@ -466,19 +466,19 @@
       "icon": "https://raw.githubusercontent.com/phantomptr/ps5upload/60bb7d2a21d1c0ccc2ad64709c7d7fbe8e52cba4/client/icons/linux/icon_256x256.png",
       "filename": "ps5upload.elf",
       "path": "apps/ps5upload.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.46/ps5upload-12.6.46.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.6/ps5upload-13.0.6.elf",
       "description": "Fast LAN transfer, PKG install, image mount, files, and payload send.",
-      "version": "v12.6.46",
+      "version": "v13.0.6",
       "category": "Files",
       "author": "phantomptr",
-      "size": 12522680,
-      "checksum": "d762e1e3c65f36ed2d1cacce129a612c4777755684560b600a1e216dd445813a",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.46/ps5upload-12.6.46.elf",
+      "size": 13162640,
+      "checksum": "535bbe7583a0da07e74ee85e9adf797c0f8fddb5885947a36fc3384bfd6dfaec",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.6/ps5upload-13.0.6.elf",
       "github_latest": {
         "repo": "phantomptr/ps5upload",
         "asset": "^ps5upload(-[0-9.]+)?\\.elf$"
       },
-      "sha256": "d762e1e3c65f36ed2d1cacce129a612c4777755684560b600a1e216dd445813a"
+      "sha256": "535bbe7583a0da07e74ee85e9adf797c0f8fddb5885947a36fc3384bfd6dfaec"
     },
     {
       "name": "BFpilot.elf",
@@ -1363,15 +1363,15 @@
       "icon": "https://raw.githubusercontent.com/strongt1me/ps5-cooling-system-center-pro/87705e716e62a98d1134d02068aa29b9424ffb4b/tile/sce_sys/icon0.png",
       "filename": "PS5_Cooling_System_Center.elf",
       "path": "system/PS5_Cooling_System_Center.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v1.98.0/PS5_Cooling_System_Center_v1.98.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.0.0/PS5_Cooling_System_Center_v2.0.0.elf",
       "description": "Fan control and temperature monitor with a web page.",
-      "version": "v1.98.0",
+      "version": "v2.0.0",
       "category": "System",
       "author": "strongt1me",
-      "size": 25173472,
-      "checksum": "9d8339f2231ca17b4e05c4e58e19bc88f1ad7355d7c6b1dbfd4903ee785ea4eb",
-      "sha256": "9d8339f2231ca17b4e05c4e58e19bc88f1ad7355d7c6b1dbfd4903ee785ea4eb",
-      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v1.98.0/PS5_Cooling_System_Center_v1.98.0.elf",
+      "size": 25075168,
+      "checksum": "45f6f4480a7fcd78274fa321eb2d1c3962823f6164b9841b54c22629555dada5",
+      "sha256": "45f6f4480a7fcd78274fa321eb2d1c3962823f6164b9841b54c22629555dada5",
+      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.0.0/PS5_Cooling_System_Center_v2.0.0.elf",
       "github_latest": {
         "repo": "strongt1me/ps5-cooling-system-center-pro",
         "asset": "^PS5_Cooling_System_Center(_v[0-9.]+)?\\.elf$"
