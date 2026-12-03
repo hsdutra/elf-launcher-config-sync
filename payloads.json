@@ -466,19 +466,19 @@
       "icon": "https://raw.githubusercontent.com/phantomptr/ps5upload/60bb7d2a21d1c0ccc2ad64709c7d7fbe8e52cba4/client/icons/linux/icon_256x256.png",
       "filename": "ps5upload.elf",
       "path": "apps/ps5upload.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.16/ps5upload-13.0.16.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.21/ps5upload-13.0.21.elf",
       "description": "Fast LAN transfer, PKG install, image mount, files, and payload send.",
-      "version": "v13.0.16",
+      "version": "v13.0.21",
       "category": "Files",
       "author": "phantomptr",
-      "size": 13387960,
-      "checksum": "c3c02d7333969781eacd3415d4e404ed37048c32818f54fd4dbef690f752bd60",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.16/ps5upload-13.0.16.elf",
+      "size": 13526168,
+      "checksum": "64e56f877a1a3839537892cdcb36ea04055e39bd03f9d351f676f577bdb45294",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.21/ps5upload-13.0.21.elf",
       "github_latest": {
         "repo": "phantomptr/ps5upload",
         "asset": "^ps5upload(-[0-9.]+)?\\.elf$"
       },
-      "sha256": "c3c02d7333969781eacd3415d4e404ed37048c32818f54fd4dbef690f752bd60"
+      "sha256": "64e56f877a1a3839537892cdcb36ea04055e39bd03f9d351f676f577bdb45294"
     },
     {
       "name": "BFpilot.elf",
@@ -1129,15 +1129,15 @@
       "icon": "https://raw.githubusercontent.com/holdmysocks/ps5-tailscale/e4986b4d52af6a63f9be14d9de616d267c566de1/appicon/icon0.png",
       "filename": "tailscale.elf",
       "path": "tools/tailscale.elf",
-      "url": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.5/tailscale-0.7.5.elf",
+      "url": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.6/tailscale-0.7.6.elf",
       "description": "Tailscale VPN, for Remote Play or Moonlight from anywhere.",
-      "version": "v0.7.5",
+      "version": "v0.7.6",
       "category": "Network",
       "author": "holdmysocks",
       "size": 25196944,
-      "checksum": "4a3ee8758115d16875eecc8b89443746097f55362e9fef2fae9c6392814efb5e",
-      "sha256": "4a3ee8758115d16875eecc8b89443746097f55362e9fef2fae9c6392814efb5e",
-      "source_direct": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.5/tailscale-0.7.5.elf",
+      "checksum": "00bfee616f4969ed8dbbb456c43111a3ceac4929148da42130498dbe3de1f66a",
+      "sha256": "00bfee616f4969ed8dbbb456c43111a3ceac4929148da42130498dbe3de1f66a",
+      "source_direct": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.6/tailscale-0.7.6.elf",
       "github_latest": {
         "repo": "holdmysocks/ps5-tailscale",
         "asset": "^tailscale(-[0-9.]+)?\\.elf$"
